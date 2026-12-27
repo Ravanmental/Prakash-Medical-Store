@@ -1,0 +1,6 @@
+{
+  "name": "Prakash Medical Store",
+  "description": "Trusted neighborhood chemist on Saddipur Road, Jahangeerabad Raj, Barabanki (225203). Genuine Allopathic, Ayurvedic, and Veterinary medicines with WhatsApp ordering and home delivery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
